@@ -74,14 +74,69 @@ motto:      "Keep learning, keep building"
 
 <p align="center"><img src="assets/services.svg" width="100%" alt="What I do: GenAI and RAG pipelines, agentic workflows and MCP, MLOps and production, validation and guardrails" /></p>
 
-<p align="center"><img src="assets/h-stack.svg" width="100%" alt="Tech stack" /></p>
+<p align="center"><img src="assets/h-stack.svg" width="100%" alt="Tech stack, by category" /></p>
 
+<p align="center"><sub>Hover over a logo to see how I use it.</sub></p>
+
+<p align="center"><img src="assets/cat-lang.svg" height="40" alt="Languages & Data" /></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,r,mysql,postgres,mongodb,pytorch,tensorflow,sklearn&theme=dark" alt="Languages and ML" /><br/>
-  <img src="https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,fastapi,flask,githubactions,jenkins,grafana,git&theme=dark" alt="Cloud and MLOps" />
+  <a href="https://www.python.org" title="Python: My main language for ML, data pipelines and AI agents"><img src="assets/icons/python.svg" width="58" height="58" alt="Python" title="Python: My main language for ML, data pipelines and AI agents" /></a>
+  <a href="https://dev.java" title="Java: Enterprise services and integrations"><img src="assets/icons/java.svg" width="58" height="58" alt="Java" title="Java: Enterprise services and integrations" /></a>
+  <a href="https://www.r-project.org" title="R: Statistical analysis and forecasting experiments"><img src="assets/icons/r.svg" width="58" height="58" alt="R" title="R: Statistical analysis and forecasting experiments" /></a>
+  <a href="https://www.postgresql.org" title="PostgreSQL: Relational data for production apps"><img src="assets/icons/postgresql.svg" width="58" height="58" alt="PostgreSQL" title="PostgreSQL: Relational data for production apps" /></a>
+  <a href="https://www.mysql.com" title="MySQL: Relational data and analytics"><img src="assets/icons/mysql.svg" width="58" height="58" alt="MySQL" title="MySQL: Relational data and analytics" /></a>
+  <a href="https://www.mongodb.com" title="MongoDB: Atlas vector search for RAG knowledge bases"><img src="assets/icons/mongodb.svg" width="58" height="58" alt="MongoDB" title="MongoDB: Atlas vector search for RAG knowledge bases" /></a>
+  <a href="https://redis.io" title="Redis: Caching for low-latency AI APIs"><img src="assets/icons/redis.svg" width="58" height="58" alt="Redis" title="Redis: Caching for low-latency AI APIs" /></a>
+  <a href="https://pandas.pydata.org" title="pandas: Data wrangling and feature engineering"><img src="assets/icons/pandas.svg" width="58" height="58" alt="pandas" title="pandas: Data wrangling and feature engineering" /></a>
+  <a href="https://numpy.org" title="NumPy: Numerical computing"><img src="assets/icons/numpy.svg" width="58" height="58" alt="NumPy" title="NumPy: Numerical computing" /></a>
+  <a href="https://spark.apache.org" title="Apache Spark: Large-scale data processing with PySpark"><img src="assets/icons/spark.svg" width="58" height="58" alt="Apache Spark" title="Apache Spark: Large-scale data processing with PySpark" /></a>
+  <a href="https://jupyter.org" title="Jupyter: Exploration and prototyping"><img src="assets/icons/jupyter.svg" width="58" height="58" alt="Jupyter" title="Jupyter: Exploration and prototyping" /></a>
 </p>
+
+<p align="center"><img src="assets/cat-ml.svg" height="40" alt="ML & Deep Learning" /></p>
 <p align="center">
-  <img src="https://img.shields.io/badge/LangChain-0b1110?style=flat-square&logo=langchain&logoColor=1fe0a0" alt="LangChain" /> <img src="https://img.shields.io/badge/LangGraph-0b1110?style=flat-square&logo=langgraph&logoColor=1fe0a0" alt="LangGraph" /> <img src="https://img.shields.io/badge/Hugging%20Face-0b1110?style=flat-square&logo=huggingface&logoColor=1fe0a0" alt="Hugging Face" /> <img src="https://img.shields.io/badge/OpenAI-0b1110?style=flat-square&logo=openai&logoColor=1fe0a0" alt="OpenAI" /> <img src="https://img.shields.io/badge/Anthropic-0b1110?style=flat-square&logo=anthropic&logoColor=1fe0a0" alt="Anthropic" /> <img src="https://img.shields.io/badge/MCP-0b1110?style=flat-square&logo=modelcontextprotocol&logoColor=1fe0a0" alt="MCP" /> <img src="https://img.shields.io/badge/Mistral-0b1110?style=flat-square&logo=mistralai&logoColor=1fe0a0" alt="Mistral" /> <img src="https://img.shields.io/badge/PEFT%20%2F%20LoRA-0b1110?style=flat-square" alt="PEFT / LoRA" /> <img src="https://img.shields.io/badge/Terraform-0b1110?style=flat-square&logo=terraform&logoColor=1fe0a0" alt="Terraform" /> <img src="https://img.shields.io/badge/MongoDB%20Atlas%20Vector-0b1110?style=flat-square&logo=mongodb&logoColor=1fe0a0" alt="MongoDB Atlas Vector" /> <img src="https://img.shields.io/badge/MLflow-0b1110?style=flat-square&logo=mlflow&logoColor=1fe0a0" alt="MLflow" /> <img src="https://img.shields.io/badge/Power%20BI-0b1110?style=flat-square&logo=powerbi&logoColor=1fe0a0" alt="Power BI" />
+  <a href="https://pytorch.org" title="PyTorch: Deep learning and LLM fine-tuning"><img src="assets/icons/pytorch.svg" width="58" height="58" alt="PyTorch" title="PyTorch: Deep learning and LLM fine-tuning" /></a>
+  <a href="https://www.tensorflow.org" title="TensorFlow: Deep learning models (LSTM, CNN)"><img src="assets/icons/tensorflow.svg" width="58" height="58" alt="TensorFlow" title="TensorFlow: Deep learning models (LSTM, CNN)" /></a>
+  <a href="https://keras.io" title="Keras: Fast deep-learning prototyping"><img src="assets/icons/keras.svg" width="58" height="58" alt="Keras" title="Keras: Fast deep-learning prototyping" /></a>
+  <a href="https://scikit-learn.org" title="scikit-learn: Classical ML, pipelines and evaluation"><img src="assets/icons/sklearn.svg" width="58" height="58" alt="scikit-learn" title="scikit-learn: Classical ML, pipelines and evaluation" /></a>
+  <a href="https://xgboost.ai" title="XGBoost: Gradient boosting for demand forecasting"><img src="assets/icons/xgboost.svg" width="58" height="58" alt="XGBoost" title="XGBoost: Gradient boosting for demand forecasting" /></a>
+</p>
+
+<p align="center"><img src="assets/cat-genai.svg" height="40" alt="GenAI & Agents" /></p>
+<p align="center">
+  <a href="https://openai.com" title="OpenAI: GPT-4o reasoning and extraction"><img src="assets/icons/openai.svg" width="58" height="58" alt="OpenAI" title="OpenAI: GPT-4o reasoning and extraction" /></a>
+  <a href="https://www.anthropic.com" title="Anthropic: Claude models for agents and tool use"><img src="assets/icons/anthropic.svg" width="58" height="58" alt="Anthropic" title="Anthropic: Claude models for agents and tool use" /></a>
+  <a href="https://claude.ai" title="Claude: Agentic coding and vision (used in archgen)"><img src="assets/icons/claude.svg" width="58" height="58" alt="Claude" title="Claude: Agentic coding and vision (used in archgen)" /></a>
+  <a href="https://gemini.google.com" title="Google Gemini: Multimodal LLM experiments"><img src="assets/icons/gemini.svg" width="58" height="58" alt="Google Gemini" title="Google Gemini: Multimodal LLM experiments" /></a>
+  <a href="https://mistral.ai" title="Mistral AI: Mistral 7B fine-tuned with PEFT/LoRA"><img src="assets/icons/mistral.svg" width="58" height="58" alt="Mistral AI" title="Mistral AI: Mistral 7B fine-tuned with PEFT/LoRA" /></a>
+  <a href="https://huggingface.co" title="Hugging Face: Open models, PEFT/LoRA and datasets"><img src="assets/icons/huggingface.svg" width="58" height="58" alt="Hugging Face" title="Hugging Face: Open models, PEFT/LoRA and datasets" /></a>
+  <a href="https://www.langchain.com" title="LangChain: RAG pipelines and LLM tooling"><img src="assets/icons/langchain.svg" width="58" height="58" alt="LangChain" title="LangChain: RAG pipelines and LLM tooling" /></a>
+  <a href="https://www.langchain.com/langgraph" title="LangGraph: Stateful agents with verify-and-repair loops"><img src="assets/icons/langgraph.svg" width="58" height="58" alt="LangGraph" title="LangGraph: Stateful agents with verify-and-repair loops" /></a>
+  <a href="https://modelcontextprotocol.io" title="Model Context Protocol: Giving LLMs safe tools (api-to-mcp)"><img src="assets/icons/mcp.svg" width="58" height="58" alt="Model Context Protocol" title="Model Context Protocol: Giving LLMs safe tools (api-to-mcp)" /></a>
+</p>
+
+<p align="center"><img src="assets/cat-cloud.svg" height="40" alt="Cloud & MLOps" /></p>
+<p align="center">
+  <a href="https://aws.amazon.com" title="AWS: Cloud ML, SageMaker and Terraform deployments"><img src="assets/icons/aws.svg" width="58" height="58" alt="AWS" title="AWS: Cloud ML, SageMaker and Terraform deployments" /></a>
+  <a href="https://azure.microsoft.com" title="Azure: Enterprise cloud and ML services"><img src="assets/icons/azure.svg" width="58" height="58" alt="Azure" title="Azure: Enterprise cloud and ML services" /></a>
+  <a href="https://cloud.google.com" title="Google Cloud: Cloud Run, GKE and Terraform (archgen)"><img src="assets/icons/gcp.svg" width="58" height="58" alt="Google Cloud" title="Google Cloud: Cloud Run, GKE and Terraform (archgen)" /></a>
+  <a href="https://www.docker.com" title="Docker: Containerised AI services"><img src="assets/icons/docker.svg" width="58" height="58" alt="Docker" title="Docker: Containerised AI services" /></a>
+  <a href="https://kubernetes.io" title="Kubernetes: Scaling services in production"><img src="assets/icons/kubernetes.svg" width="58" height="58" alt="Kubernetes" title="Kubernetes: Scaling services in production" /></a>
+  <a href="https://www.terraform.io" title="Terraform: Infrastructure as code for AWS and GCP"><img src="assets/icons/terraform.svg" width="58" height="58" alt="Terraform" title="Terraform: Infrastructure as code for AWS and GCP" /></a>
+  <a href="https://github.com/features/actions" title="GitHub Actions: CI/CD and automation"><img src="assets/icons/githubactions.svg" width="58" height="58" alt="GitHub Actions" title="GitHub Actions: CI/CD and automation" /></a>
+  <a href="https://www.jenkins.io" title="Jenkins: CI/CD pipelines"><img src="assets/icons/jenkins.svg" width="58" height="58" alt="Jenkins" title="Jenkins: CI/CD pipelines" /></a>
+  <a href="https://mlflow.org" title="MLflow: Experiment tracking and model registry"><img src="assets/icons/mlflow.svg" width="58" height="58" alt="MLflow" title="MLflow: Experiment tracking and model registry" /></a>
+  <a href="https://fastapi.tiangolo.com" title="FastAPI: Production AI backends with caching and retries"><img src="assets/icons/fastapi.svg" width="58" height="58" alt="FastAPI" title="FastAPI: Production AI backends with caching and retries" /></a>
+  <a href="https://flask.palletsprojects.com" title="Flask: Lightweight model APIs"><img src="assets/icons/flask.svg" width="58" height="58" alt="Flask" title="Flask: Lightweight model APIs" /></a>
+  <a href="https://git-scm.com" title="Git: Version control"><img src="assets/icons/git.svg" width="58" height="58" alt="Git" title="Git: Version control" /></a>
+  <a href="https://grafana.com" title="Grafana: Monitoring and dashboards"><img src="assets/icons/grafana.svg" width="58" height="58" alt="Grafana" title="Grafana: Monitoring and dashboards" /></a>
+</p>
+
+<p align="center"><img src="assets/cat-bi.svg" height="40" alt="Analytics & BI" /></p>
+<p align="center">
+  <a href="https://www.microsoft.com/power-platform/products/power-bi" title="Power BI: Forecasting dashboards for business teams"><img src="assets/icons/powerbi.svg" width="58" height="58" alt="Power BI" title="Power BI: Forecasting dashboards for business teams" /></a>
+  <a href="https://www.tableau.com" title="Tableau: Interactive data stories"><img src="assets/icons/tableau.svg" width="58" height="58" alt="Tableau" title="Tableau: Interactive data stories" /></a>
+  <a href="https://plotly.com" title="Plotly: Interactive charts in Python"><img src="assets/icons/plotly.svg" width="58" height="58" alt="Plotly" title="Plotly: Interactive charts in Python" /></a>
 </p>
 
 <p align="center"><img src="assets/h-stats.svg" width="100%" alt="GitHub analytics" /></p>

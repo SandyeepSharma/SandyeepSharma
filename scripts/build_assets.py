@@ -492,6 +492,19 @@ def section(label: str, title: str, icon: str, content: tuple) -> str:
     return svg(hh + ch, head + f'<g transform="translate(0,{hh})">{cbody}</g>', cextra, ccss)
 
 
+def category(label: str, n: int) -> str:
+    """Small pill label for a tech-stack category, e.g. 'GenAI & Agents · 9'."""
+    w = 52 + len(label) * 10.2 + 40
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w:.0f}" height="48" viewBox="0 0 {w:.0f} 48" font-family="{FONT}">
+<defs><linearGradient id="b" x1="0" x2="1"><stop offset="0" stop-color="{GREEN}" stop-opacity=".22"/><stop offset="1" stop-color="{GREEN}" stop-opacity=".04"/></linearGradient></defs>
+<rect x=".5" y=".5" width="{w-1:.0f}" height="47" rx="23.5" fill="#0a0f12" stroke="{GREEN}" stroke-opacity=".35"/>
+<rect x=".5" y=".5" width="{w-1:.0f}" height="47" rx="23.5" fill="url(#b)"/>
+<circle cx="26" cy="24" r="5" fill="{GREEN}"/><circle cx="26" cy="24" r="9" fill="{GREEN}" opacity=".25"/>
+<text x="44" y="30" font-size="17" font-weight="600" fill="{TEXT}">{escape(label)}</text>
+<text x="{w-22:.0f}" y="30" text-anchor="end" font-size="15" fill="{GREEN}">{n}</text>
+</svg>"""
+
+
 def divider() -> str:
     h = 40
     body = f'<rect width="{W}" height="{h}" fill="{BG}"/><rect x="{W*0.15}" y="18" width="{W*0.7}" height="2" rx="1" fill="url(#edge)"/><rect x="{W*0.15}" y="15" width="{W*0.7}" height="8" rx="4" fill="url(#edge)" opacity=".6" filter="url(#blur8)"/>'
@@ -508,7 +521,10 @@ def main() -> None:
         "services.svg": section("What I do", "AI Systems Built for Production", "star", bento()),
         "contact.svg": svg(*contact()),
         "divider.svg": divider(),
-        "h-stack.svg": header("Tech stack", "My Whole Stack, in One Place.", "shield"),
+        "h-stack.svg": header("Tech stack", "My Stack, by Category.", "shield"),
+        **{f"cat-{k}.svg": category(lbl, n) for k, lbl, n in [
+            ("lang", "Languages & Data", 11), ("ml", "ML & Deep Learning", 5), ("genai", "GenAI & Agents", 9),
+            ("cloud", "Cloud & MLOps", 13), ("bi", "Analytics & BI", 3)]},
         "h-stats.svg": header("GitHub analytics", "Shipping, Every Day.", "bolt"),
     }
     for stale in ("about.svg", "bento.svg"):

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" aria-label="Mistral AI">
+<title>Mistral AI</title>
+<defs>
+  <linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1fe0a0" stop-opacity=".55"/><stop offset=".55" stop-color="#1fe0a0" stop-opacity=".1"/><stop offset="1" stop-color="#ffffff" stop-opacity=".06"/></linearGradient>
+  <radialGradient id="g" cx=".2" cy=".1" r=".9"><stop offset="0" stop-color="#FA520F" stop-opacity=".28"/><stop offset=".7" stop-color="#FA520F" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="1" y="1" width="118" height="118" rx="28" fill="url(#b)"/>
+<rect x="2.5" y="2.5" width="115" height="115" rx="26.5" fill="#0a0f12"/>
+<rect x="2.5" y="2.5" width="115" height="115" rx="26.5" fill="url(#g)"/>
+<g transform="translate(32 32) scale(2.333)"><path d="M17.143 3.429v3.428h-3.429v3.429h-3.428V6.857H6.857V3.43H3.43v13.714H0v3.428h10.286v-3.428H6.857v-3.429h3.429v3.429h3.429v-3.429h3.428v3.429h-3.428v3.428H24v-3.428h-3.43V3.429z" fill="#FA520F"/></g>
+</svg>

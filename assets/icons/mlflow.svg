@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" aria-label="MLflow">
+<title>MLflow</title>
+<defs>
+  <linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1fe0a0" stop-opacity=".55"/><stop offset=".55" stop-color="#1fe0a0" stop-opacity=".1"/><stop offset="1" stop-color="#ffffff" stop-opacity=".06"/></linearGradient>
+  <radialGradient id="g" cx=".2" cy=".1" r=".9"><stop offset="0" stop-color="#0194E2" stop-opacity=".28"/><stop offset=".7" stop-color="#0194E2" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="1" y="1" width="118" height="118" rx="28" fill="url(#b)"/>
+<rect x="2.5" y="2.5" width="115" height="115" rx="26.5" fill="#0a0f12"/>
+<rect x="2.5" y="2.5" width="115" height="115" rx="26.5" fill="url(#g)"/>
+<g transform="translate(32 32) scale(2.333)"><path d="M11.883.002a12.044 12.044 0 0 0-9.326 19.463l3.668-2.694A7.573 7.573 0 0 1 12.043 4.45v2.867l6.908-5.14A12.012 12.012 0 0 0 11.883.002zm9.562 4.533L17.777 7.23a7.573 7.573 0 0 1-5.818 12.322v-2.867l-6.908 5.14a12.046 12.046 0 0 0 16.394-17.29z" fill="#0194E2"/></g>
+</svg>

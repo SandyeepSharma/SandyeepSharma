@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" aria-label="TensorFlow">
+<title>TensorFlow</title>
+<defs>
+  <linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1fe0a0" stop-opacity=".55"/><stop offset=".55" stop-color="#1fe0a0" stop-opacity=".1"/><stop offset="1" stop-color="#ffffff" stop-opacity=".06"/></linearGradient>
+  <radialGradient id="g" cx=".2" cy=".1" r=".9"><stop offset="0" stop-color="#FF6F00" stop-opacity=".28"/><stop offset=".7" stop-color="#FF6F00" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="1" y="1" width="118" height="118" rx="28" fill="url(#b)"/>
+<rect x="2.5" y="2.5" width="115" height="115" rx="26.5" fill="#0a0f12"/>
+<rect x="2.5" y="2.5" width="115" height="115" rx="26.5" fill="url(#g)"/>
+<g transform="translate(32 32) scale(2.333)"><path d="M1.292 5.856L11.54 0v24l-4.095-2.378V7.603l-6.168 3.564.015-5.31zm21.43 5.311l-.014-5.31L12.46 0v24l4.095-2.378V14.87l3.092 1.788-.018-4.618-3.074-1.756V7.603l6.168 3.564z" fill="#FF6F00"/></g>
+</svg>
