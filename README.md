@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=760&height=50&lines=Building+AI+agents+that+ship+to+production;Agentic+AI+%7C+LLMs+%7C+RAG+%7C+MCP+%7C+MLOps;8%2B+years+turning+data+into+decisions;From+OpenAPI+spec+to+self-verified+MCP+server" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=760&height=50&lines=Building+AI+agents+that+ship+to+production;Agentic+AI+%7C+LLMs+%7C+RAG+%7C+MCP+%7C+MLOps;Agentic+AI+%26+GenAI+enthusiast;From+OpenAPI+spec+to+self-verified+MCP+server" alt="Typing SVG" />
   </a>
 </p>
 
@@ -13,7 +13,7 @@
   <a href="https://www.linkedin.com/in/sandyeepsharma/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://medium.com/@sandyeep70"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
   <a href="https://youtube.com/@sandysharma_AI"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-  <a href="https://sandyeepsharma.github.io/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://sandyeepsharma.github.io/Sandeep_Sharma/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
   <a href="https://huggingface.co/SandyeepSharma"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" /></a>
 </p>
 
@@ -33,30 +33,33 @@
 <tr>
 <td width="55%" valign="top">
 
-I'm a **Principal AI Engineer** with **8+ years** of experience building production-grade AI across enterprise software, supply chain and manufacturing.
+I'm a **Principal AI Engineer at OpenText** and a true **Agentic AI and GenAI enthusiast**. I love turning new AI ideas into systems that people actually use.
 
-- 🤖 Currently building **AI agents and agentic workflows** at **OpenText**
-- 🌱 Previously architected a **GenAI decarbonisation platform**: GPT-4o reasoning, RAG over 135 industry documents, a 133-rule constraint engine and ranked, cited recommendations in under 2 minutes
-- 📈 Raised demand forecast accuracy from **55% to 82%** across 15+ markets at **PepsiCo**
-- 🔥 Shipped a **RAG chatbot** on Mistral 7B and Falcon 40B (PEFT/LoRA) for fire-safety ops at **Johnson Controls**
-- 💬 Ask me about **LLMs, RAG, Agentic AI, MCP, MLOps**
+- 🤖 **What excites me:** AI agents that plan, use tools and check their own work
+- 🧠 **What I enjoy building:** LLM apps, RAG pipelines and MCP servers
+- 🌱 **What I'm exploring:** multi-agent systems, agent evaluation and making GenAI reliable in production
+- ✍️ **What I like to do:** share what I learn through articles, videos and open source
+- 🏏 **Off the keyboard:** you'll find me playing **cricket** 🏏 or **table tennis** 🏓
+- 💬 **Ask me about:** Agentic AI, GenAI, RAG, MCP, or the latest cricket match!
 
 </td>
 <td width="45%" valign="top">
 
 ```yaml
-name:      Sandeep Sharma
-role:      Principal AI Engineer
-company:   OpenText
-location:  Cork, Ireland
-focus:
-  - Agentic AI & multi-agent systems
-  - LLMs, RAG & vector search
+name:       Sandeep Sharma
+role:       Principal AI Engineer
+company:    OpenText
+location:   Cork, Ireland
+passions:
+  - Agentic AI
+  - Generative AI & LLMs
+  - RAG & knowledge systems
   - Model Context Protocol (MCP)
-  - MLOps & production FastAPI
-journey:   [TCS, Dell, Johnson Controls,
-            PepsiCo, Mavarick, OpenText]
-motto:     "Ship it, measure it, improve it"
+hobbies:
+  - Cricket 🏏
+  - Table tennis 🏓
+currently:  "Building AI agents"
+motto:      "Keep learning, keep building"
 ```
 
 </td>
