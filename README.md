@@ -159,14 +159,16 @@ motto:      "Keep learning, keep building"
 
 ---
 
-## 💼 Career Journey
+## 💼 My Journey
 
 ```mermaid
 timeline
+    2016 : Tata Consultancy Services — Data Scientist & Analyst (chatbots, fraud anomaly detection)
+    2019 : MTU Cork, Ireland — MSc in Data Science & Analytics 🎓
     2020 : Dell Technologies — NLP for customer insights (BERT, LDA, BiLSTM)
     2022 : Johnson Controls — RAG chatbot, BART summarisation, BERT classifiers
-    2024 : PepsiCo — Demand forecasting (55% → 82%), fine-tuned LLM chatbot
-    2026 : Mavarick — GenAI decarbonisation platform (GPT-4o, RAG, 133-rule engine)
+    2024 : PepsiCo — Demand forecasting, fine-tuned LLM chatbot
+    2026 : Mavarick — GenAI decarbonisation platform (GPT-4o, RAG)
          : OpenText — Principal AI Engineer, AI agents & agentic workflows
 ```
 
