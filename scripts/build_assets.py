@@ -302,39 +302,89 @@ def work() -> str:
 # --------------------------------------------------------------------------
 # 5. journey stepper
 # --------------------------------------------------------------------------
-JOURNEY = [
-    ("2012 – 2016", "BTech, Electrical Engineering", "India. Where the love for systems and problem-solving began."),
-    ("2016 – 2019", "Tata Consultancy Services", "Data Scientist & Analyst: chatbots, fraud anomaly detection, impact analysis."),
-    ("2019 – 2020", "MTU Cork — MSc Data Science & Analytics", "Moved to Ireland and went deep on ML and analytics."),
-    ("2020 – 2022", "Dell Technologies", "BERT and LDA for customer insight, forum routing, early-warning system."),
-    ("2022 – 2024", "Johnson Controls", "RAG chatbot, BART summarisation and BERT classifiers for fire-detection SaaS."),
-    ("2024 – 2026", "PepsiCo", "Demand forecasting across 15+ markets and a fine-tuned business chatbot."),
-    ("2026", "Mavarick", "Lead AI Engineer: GenAI decarbonisation platform with RAG."),
-    ("2026 – Present", "OpenText", "Principal AI Engineer, building AI agents and agentic workflows."),
+JOURNEY = [  # period, mono, organisation, role, chips, kind
+    ("2012 – 2016", "BT", "BTech, Electrical Engineering", "Education · India", ["Engineering", "Problem solving"], "edu"),
+    ("2016 – 2019", "TCS", "Tata Consultancy Services", "Data Scientist & Analyst", ["Chatbots", "Anomaly detection", "SVM"], "work"),
+    ("2019 – 2020", "MTU", "MTU Cork, Ireland", "MSc Data Science & Analytics", ["Machine learning", "Analytics"], "edu"),
+    ("2020 – 2022", "D", "Dell Technologies", "Senior Data Analyst & Scientist", ["BERT", "LDA", "BiLSTM"], "work"),
+    ("2022 – 2024", "JCI", "Johnson Controls", "Data Scientist & Analyst", ["RAG", "Mistral 7B", "BART"], "work"),
+    ("2024 – 2026", "P", "PepsiCo", "Supply Chain Data Scientist", ["Forecasting", "XGBoost", "LoRA"], "work"),
+    ("2026", "M", "Mavarick", "Lead AI Engineer", ["GPT-4o", "RAG", "FastAPI"], "work"),
+    ("2026 – Now", "OT", "OpenText", "Principal AI Engineer", ["AI agents", "Agentic workflows", "MCP"], "now"),
 ]
+VIOLET = "#8b6cff"
 
 
-def journey() -> str:
-    step = 92
-    top = 40
-    h = top + step * len(JOURNEY) + 20
-    bx = 500
-    bar_h = step * (len(JOURNEY) - 1) + 30
-    body = [f'<g>{globe(240, h/2, 210, rot=3.6, tilt=0.42, n=8000)}</g>',
-            f'<rect x="{bx}" y="{top}" width="30" height="{bar_h}" rx="15" fill="{GREEN}" fill-opacity=".1"/>',
-            f'<rect x="{bx}" y="{top}" width="30" height="{bar_h}" rx="15" fill="url(#bar)"/>']
-    for i, (when, title, desc) in enumerate(JOURNEY):
-        y = top + i * step
-        now = i == len(JOURNEY) - 1
-        circ = GREEN if now else "#f1f4f2"
-        body.append(f"""<g>
-<circle cx="{bx+15}" cy="{y+15}" r="13" fill="{circ}" stroke="{BG}" stroke-width="3"/>{'<circle cx="%s" cy="%s" r="18" fill="%s" opacity=".35" filter="url(#blur8)"/>' % (bx+15, y+15, GREEN) if now else ''}
-<text x="{bx+15}" y="{y+20}" text-anchor="middle" font-size="13" font-weight="700" fill="{BG}">{i+1}</text>
-<text x="{bx+60}" y="{y+8}" font-size="16" class="g">{escape(when)}</text>
-<text x="{bx+60}" y="{y+35}" font-size="23" font-weight="500" fill="#d7dce6">{escape(title)}</text>
-<text x="{bx+60}" y="{y+60}" font-size="16" class="m">{escape(desc)}</text></g>""")
-    extra = GLOBE_DEFS + f'<linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f3f31"/><stop offset=".8" stop-color="#3fae86"/><stop offset="1" stop-color="#79d9b5"/></linearGradient>'
-    return h, "\n".join(body), extra, TWINKLE_CSS
+def _tw(text: str, size: float) -> float:
+    """Rough text width for the system sans font."""
+    return sum((0.33 if c in " .,·'il" else 0.62 if c.isupper() else 0.55) for c in text) * size
+
+
+def journey() -> tuple:
+    cw, chh, gap, top = 500, 134, 88, 40
+    cx = W / 2
+    h = top + gap * (len(JOURNEY) - 1) + chh + 40
+    parts = [
+        f'<rect x="{cx-1.5}" y="{top}" width="3" height="{h-top-40}" rx="1.5" fill="url(#spine)"/>',
+        f'<rect x="{cx-5}" y="{top}" width="10" height="{h-top-40}" rx="5" fill="url(#spine)" opacity=".35" filter="url(#blur8)"/>',
+        f'<rect x="{cx-1.5}" y="{top}" width="3" height="80" rx="1.5" fill="#b9ffe6" class="flow"/>',
+    ]
+    grads = []
+    for i, (period, mono, org, role, chips, kind) in enumerate(JOURNEY):
+        left = i % 2 == 0
+        y = top + i * gap
+        x = cx - 48 - cw if left else cx + 48
+        acc = VIOLET if kind == "edu" else GREEN
+        gid = f"cg{i}"
+        grads.append(
+            f'<linearGradient id="{gid}" x1="{1 if left else 0}" y1="0" x2="{0 if left else 1}" y2="1">'
+            f'<stop offset="0" stop-color="{acc}" stop-opacity=".75"/><stop offset=".45" stop-color="{acc}" stop-opacity=".12"/>'
+            f'<stop offset="1" stop-color="#ffffff" stop-opacity=".06"/></linearGradient>'
+            f'<radialGradient id="{gid}f" cx="{1 if left else 0}" cy="0" r="1"><stop offset="0" stop-color="{acc}" stop-opacity=".16"/>'
+            f'<stop offset=".6" stop-color="{acc}" stop-opacity="0"/></radialGradient>')
+        # connector + node
+        nx = cx
+        ny = y + 38
+        cxs = x + cw if left else x
+        parts.append(f'<line x1="{cxs}" y1="{ny}" x2="{nx}" y2="{ny}" stroke="{acc}" stroke-opacity=".45" stroke-dasharray="3 4"/>')
+        if kind == "now":
+            parts.append(f'<circle cx="{nx}" cy="{ny}" r="16" fill="{GREEN}" opacity=".35" filter="url(#blur8)" class="pulse"/>'
+                         f'<circle cx="{nx}" cy="{ny}" r="9" fill="{GREEN}"/><circle cx="{nx}" cy="{ny}" r="4" fill="#eafff6"/>')
+        else:
+            parts.append(f'<circle cx="{nx}" cy="{ny}" r="8" fill="{BG}" stroke="{acc}" stroke-width="2.5"/>'
+                         f'<circle cx="{nx}" cy="{ny}" r="3" fill="{acc}"/>')
+        # card
+        parts.append(f'<rect x="{x}" y="{y}" width="{cw}" height="{chh}" rx="20" fill="url(#{gid})"/>'
+                     f'<rect x="{x+1}" y="{y+1}" width="{cw-2}" height="{chh-2}" rx="19" fill="#090d10"/>'
+                     f'<rect x="{x+1}" y="{y+1}" width="{cw-2}" height="{chh-2}" rx="19" fill="url(#{gid}f)"/>')
+        # monogram tile
+        tx, ty = x + 22, y + 22
+        parts.append(f'<rect x="{tx}" y="{ty}" width="48" height="48" rx="13" fill="{acc}" fill-opacity=".16" stroke="{acc}" stroke-opacity=".45"/>'
+                     f'<text x="{tx+24}" y="{ty+30}" text-anchor="middle" font-size="{15 if len(mono) < 3 else 13}" font-weight="700" fill="{acc}" letter-spacing=".5">{mono}</text>')
+        # titles
+        parts.append(f'<text x="{tx+64}" y="{ty+20}" font-size="20" font-weight="600" class="t">{escape(org)}</text>'
+                     f'<text x="{tx+64}" y="{ty+43}" font-size="15" fill="{acc}">{escape(role)}</text>')
+        # period pill (top-right)
+        pw = _tw(period, 12.5) + 24
+        px = x + cw - 18 - pw
+        if kind == "now":
+            parts.append(f'<rect x="{px}" y="{y+18}" width="{pw}" height="26" rx="13" fill="{GREEN}" fill-opacity=".9"/>'
+                         f'<text x="{px+pw/2}" y="{y+35.5}" text-anchor="middle" font-size="12.5" font-weight="700" fill="{BG}">{escape(period)}</text>')
+        else:
+            parts.append(f'<rect x="{px}" y="{y+18}" width="{pw}" height="26" rx="13" fill="rgba(255,255,255,.04)" stroke="rgba(255,255,255,.14)"/>'
+                         f'<text x="{px+pw/2}" y="{y+35.5}" text-anchor="middle" font-size="12.5" class="s">{escape(period)}</text>')
+        # chips
+        chx = x + 22
+        for c in chips:
+            cwid = _tw(c, 13) + 22
+            parts.append(f'<rect x="{chx}" y="{y+chh-46}" width="{cwid}" height="26" rx="13" fill="{acc}" fill-opacity=".07" stroke="{acc}" stroke-opacity=".3"/>'
+                         f'<text x="{chx+cwid/2}" y="{y+chh-28.5}" text-anchor="middle" font-size="13" fill="#d9f5ea">{escape(c)}</text>')
+            chx += cwid + 8
+    extra = "".join(grads) + (f'<linearGradient id="spine" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{VIOLET}" stop-opacity=".7"/>'
+                              f'<stop offset=".3" stop-color="{GREEN}" stop-opacity=".5"/><stop offset="1" stop-color="{GREEN}"/></linearGradient>')
+    css = f""".pulse {{ animation: p 2.2s ease-in-out infinite; }} @keyframes p {{ 50% {{ opacity: .1; }} }}
+.flow {{ opacity: 0; animation: flow 4s linear infinite; }} @keyframes flow {{ 0% {{ opacity: 0; transform: translateY(0); }} 10% {{ opacity: .9; }} 90% {{ opacity: .9; }} 100% {{ opacity: 0; transform: translateY({h-top-160}px); }} }}"""
+    return h, "\n".join(parts), extra, css
 
 
 # --------------------------------------------------------------------------

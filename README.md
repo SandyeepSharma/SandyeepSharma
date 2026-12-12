@@ -70,7 +70,7 @@ motto:      "Keep learning, keep building"
   <a href="https://github.com/SandyeepSharma/LLMs-article-generation">LLMs-article-generation</a>
 </p>
 
-<p align="center"><img src="assets/journey.svg" width="100%" alt="My journey: BTech 2012, TCS 2016, MSc at MTU Cork 2019, Dell 2020, Johnson Controls 2022, PepsiCo 2024, Mavarick 2026, OpenText 2026 to present" /></p>
+<p align="center"><img src="assets/journey.svg" width="100%" alt="My journey: BTech 2012 to 2016; Tata Consultancy Services, Data Scientist, 2016 to 2019; MSc Data Science at MTU Cork 2019 to 2020; Dell Technologies 2020 to 2022; Johnson Controls 2022 to 2024; PepsiCo 2024 to 2026; Mavarick, Lead AI Engineer, 2026; OpenText, Principal AI Engineer, 2026 to now" /></p>
 
 <p align="center"><img src="assets/services.svg" width="100%" alt="What I do: GenAI and RAG pipelines, agentic workflows and MCP, MLOps and production, validation and guardrails" /></p>
 
