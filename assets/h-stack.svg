@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<style>
+  text { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+  .h { fill: url(#hg); font-weight: 600; letter-spacing: -1.5px; }
+  .m { fill: #8b93a6; } .s { fill: #c4cad6; } .t { fill: #e8ecf5; } .g { fill: #1fe0a0; }
+  .reduce-ok {}
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  
+</style>
+<defs>
+  <linearGradient id="hg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#e8ecf5"/><stop offset="1" stop-color="#7f8796"/>
+  </linearGradient>
+  <radialGradient id="halo" cx=".5" cy="0" r=".6">
+    <stop offset="0" stop-color="#1fe0a0" stop-opacity=".28"/><stop offset="1" stop-color="#1fe0a0" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="edge" x1="0" x2="1">
+    <stop offset="0" stop-color="#1fe0a0" stop-opacity="0"/><stop offset=".5" stop-color="#4dffc3"/><stop offset="1" stop-color="#1fe0a0" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="framefill" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#1fe0a0" stop-opacity=".55"/><stop offset=".3" stop-color="#1fe0a0" stop-opacity=".08"/><stop offset="1" stop-color="#ffffff" stop-opacity=".04"/>
+  </linearGradient>
+  <filter id="blur8" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  <filter id="blur20" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="20"/></filter>
+  
+</defs>
+<rect width="1200" height="150" rx="24" fill="#05070d"/>
+
+<ellipse cx="600" cy="0" rx="420" ry="90" fill="#1fe0a0" opacity=".12" filter="url(#blur20)"/>
+<rect x="529.0" y="22" width="142.0" height="32" rx="16" fill="rgba(31,224,160,.07)" stroke="rgba(255,255,255,.16)"/><path d="M549.0 30 l-6 2.5 v4.5 c0 4 2.8 6.4 6 7.2 3.2-.8 6-3.2 6-7.2 v-4.5z" fill="#1fe0a0" fill-opacity=".6"/><text x="565.0" y="43.5" font-size="15" class="t">Tech stack</text>
+<text x="600" y="118" text-anchor="middle" font-size="50" class="h">My Whole Stack, in One Place.</text>
+</svg>

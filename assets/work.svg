@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="848" viewBox="0 0 1200 848" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<style>
+  text { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+  .h { fill: url(#hg); font-weight: 600; letter-spacing: -1.5px; }
+  .m { fill: #8b93a6; } .s { fill: #c4cad6; } .t { fill: #e8ecf5; } .g { fill: #1fe0a0; }
+  .reduce-ok {}
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  .shine { animation: sh 4s ease-in-out infinite; } @keyframes sh { 50% { opacity: .35; } }
+</style>
+<defs>
+  <linearGradient id="hg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#e8ecf5"/><stop offset="1" stop-color="#7f8796"/>
+  </linearGradient>
+  <radialGradient id="halo" cx=".5" cy="0" r=".6">
+    <stop offset="0" stop-color="#1fe0a0" stop-opacity=".28"/><stop offset="1" stop-color="#1fe0a0" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="edge" x1="0" x2="1">
+    <stop offset="0" stop-color="#1fe0a0" stop-opacity="0"/><stop offset=".5" stop-color="#4dffc3"/><stop offset="1" stop-color="#1fe0a0" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="framefill" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#1fe0a0" stop-opacity=".55"/><stop offset=".3" stop-color="#1fe0a0" stop-opacity=".08"/><stop offset="1" stop-color="#ffffff" stop-opacity=".04"/>
+  </linearGradient>
+  <filter id="blur8" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  <filter id="blur20" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="20"/></filter>
+  
+</defs>
+<rect width="1200" height="848" rx="24" fill="#05070d"/>
+
+<ellipse cx="600" cy="0" rx="420" ry="90" fill="#1fe0a0" opacity=".12" filter="url(#blur20)"/>
+<rect x="515.5" y="26" width="169.0" height="32" rx="16" fill="rgba(31,224,160,.07)" stroke="rgba(255,255,255,.16)"/><path d="M535.5 34 l2.3 5 5.4.6 -4 3.6 1.2 5.3 -4.9-2.8 -4.9 2.8 1.2-5.3 -4-3.6 5.4-.6z" fill="#1fe0a0"/><text x="551.5" y="47.5" font-size="15" class="t">Selected work</text>
+<text x="600" y="122" text-anchor="middle" font-size="50" class="h">Real Problems. Shipped Systems.</text><g transform="translate(0,150)">
+<ellipse cx="600.0" cy="34" rx="433.2" ry="34" fill="#1fe0a0" opacity=".28" filter="url(#blur20)"/>
+<rect x="30" y="40" width="1140" height="638" rx="26" fill="url(#framefill)"/>
+<rect x="39" y="49" width="1122" height="620" rx="19" fill="#070b0b"/>
+<rect x="121.2" y="39" width="957.5999999999999" height="3" rx="1.5" fill="url(#edge)"/>
+<rect x="121.2" y="37" width="957.5999999999999" height="7" rx="3" fill="url(#edge)" opacity=".6" filter="url(#blur8)"/><text x="80" y="92" font-size="13" letter-spacing="2" class="m">PROJECT</text><text x="520" y="92" font-size="13" letter-spacing="2" class="m">STACK</text><text x="720" y="92" font-size="13" letter-spacing="2" class="m">YEAR</text><text x="800" y="92" font-size="13" letter-spacing="2" class="m">STATUS</text><text x="1120" y="92" text-anchor="end" font-size="13" letter-spacing="2" class="m">AREA</text><g>
+<line x1="80" y1="110" x2="1120" y2="110" stroke="rgba(255,255,255,.08)"/>
+<circle cx="97" cy="148" r="18" fill="#4dd8ff"/><circle cx="97" cy="148" r="23" fill="#4dd8ff" opacity=".18" filter="url(#blur8)"/>
+<text x="97" y="153" text-anchor="middle" font-size="14" font-weight="700" fill="#05070d">A</text>
+<text x="128" y="143" font-size="20" font-weight="500" class="t">archgen</text>
+<text x="128" y="166" font-size="15" class="m">Diagram → access plan → Terraform</text>
+<text x="520" y="154" font-size="17" class="t">Terraform · AWS · GCP</text>
+<text x="720" y="154" font-size="17" class="t">2026</text>
+<rect x="800" y="133" width="130.4" height="30" rx="15" fill="rgba(255,255,255,.02)" stroke="rgba(255,255,255,.14)"/>
+<circle cx="815" cy="148" r="3.5" fill="#1fe0a0"/><text x="826" y="153" font-size="14.5" class="t">Open source</text>
+<text x="1102" y="154" text-anchor="end" font-size="16" class="s">Cloud &amp; DevOps</text><text x="1120" y="154" text-anchor="end" font-size="16" class="m">›</text>
+</g><g>
+<line x1="80" y1="186" x2="1120" y2="186" stroke="rgba(255,255,255,.08)"/>
+<circle cx="97" cy="224" r="18" fill="#1fe0a0"/><circle cx="97" cy="224" r="23" fill="#1fe0a0" opacity=".18" filter="url(#blur8)"/>
+<text x="97" y="229" text-anchor="middle" font-size="14" font-weight="700" fill="#05070d">M</text>
+<text x="128" y="219" font-size="20" font-weight="500" class="t">api-to-mcp</text>
+<text x="128" y="242" font-size="15" class="m">OpenAPI spec → self-verified MCP server</text>
+<text x="520" y="230" font-size="17" class="t">LangGraph · MCP</text>
+<text x="720" y="230" font-size="17" class="t">2026</text>
+<rect x="800" y="209" width="130.4" height="30" rx="15" fill="rgba(255,255,255,.02)" stroke="rgba(255,255,255,.14)"/>
+<circle cx="815" cy="224" r="3.5" fill="#1fe0a0"/><text x="826" y="229" font-size="14.5" class="t">Open source</text>
+<text x="1102" y="230" text-anchor="end" font-size="16" class="s">Agentic AI</text><text x="1120" y="230" text-anchor="end" font-size="16" class="m">›</text>
+</g><g>
+<line x1="80" y1="262" x2="1120" y2="262" stroke="rgba(255,255,255,.08)"/>
+<circle cx="97" cy="300" r="18" fill="#5ee08a"/><circle cx="97" cy="300" r="23" fill="#5ee08a" opacity=".18" filter="url(#blur8)"/>
+<text x="97" y="305" text-anchor="middle" font-size="14" font-weight="700" fill="#05070d">D</text>
+<text x="128" y="295" font-size="20" font-weight="500" class="t">Decarbonisation platform</text>
+<text x="128" y="318" font-size="15" class="m">Mavarick · ranked, cited recommendations</text>
+<text x="520" y="306" font-size="17" class="t">GPT-4o · RAG</text>
+<text x="720" y="306" font-size="17" class="t">2026</text>
+<rect x="800" y="285" width="96.80000000000001" height="30" rx="15" fill="rgba(255,255,255,.02)" stroke="rgba(255,255,255,.14)"/>
+<circle cx="815" cy="300" r="3.5" fill="#1fe0a0"/><text x="826" y="305" font-size="14.5" class="t">Shipped</text>
+<text x="1102" y="306" text-anchor="end" font-size="16" class="s">GenAI</text><text x="1120" y="306" text-anchor="end" font-size="16" class="m">›</text>
+</g><g>
+<line x1="80" y1="338" x2="1120" y2="338" stroke="rgba(255,255,255,.08)"/>
+<circle cx="97" cy="376" r="18" fill="#3aa0ff"/><circle cx="97" cy="376" r="23" fill="#3aa0ff" opacity=".18" filter="url(#blur8)"/>
+<text x="97" y="381" text-anchor="middle" font-size="14" font-weight="700" fill="#05070d">F</text>
+<text x="128" y="371" font-size="20" font-weight="500" class="t">Demand forecasting</text>
+<text x="128" y="394" font-size="15" class="m">PepsiCo · 15+ markets</text>
+<text x="520" y="382" font-size="17" class="t">XGBoost · LSTM</text>
+<text x="720" y="382" font-size="17" class="t">2025</text>
+<rect x="800" y="361" width="96.80000000000001" height="30" rx="15" fill="rgba(255,255,255,.02)" stroke="rgba(255,255,255,.14)"/>
+<circle cx="815" cy="376" r="3.5" fill="#1fe0a0"/><text x="826" y="381" font-size="14.5" class="t">Shipped</text>
+<text x="1102" y="382" text-anchor="end" font-size="16" class="s">Forecasting</text><text x="1120" y="382" text-anchor="end" font-size="16" class="m">›</text>
+</g><g>
+<line x1="80" y1="414" x2="1120" y2="414" stroke="rgba(255,255,255,.08)"/>
+<circle cx="97" cy="452" r="18" fill="#ff8a3d"/><circle cx="97" cy="452" r="23" fill="#ff8a3d" opacity=".18" filter="url(#blur8)"/>
+<text x="97" y="457" text-anchor="middle" font-size="14" font-weight="700" fill="#05070d">R</text>
+<text x="128" y="447" font-size="20" font-weight="500" class="t">Fire-safety RAG chatbot</text>
+<text x="128" y="470" font-size="15" class="m">Johnson Controls · logs &amp; inventory</text>
+<text x="520" y="458" font-size="17" class="t">Mistral 7B · LoRA</text>
+<text x="720" y="458" font-size="17" class="t">2023</text>
+<rect x="800" y="437" width="96.80000000000001" height="30" rx="15" fill="rgba(255,255,255,.02)" stroke="rgba(255,255,255,.14)"/>
+<circle cx="815" cy="452" r="3.5" fill="#1fe0a0"/><text x="826" y="457" font-size="14.5" class="t">Shipped</text>
+<text x="1102" y="458" text-anchor="end" font-size="16" class="s">RAG</text><text x="1120" y="458" text-anchor="end" font-size="16" class="m">›</text>
+</g><g>
+<line x1="80" y1="490" x2="1120" y2="490" stroke="rgba(255,255,255,.08)"/>
+<circle cx="97" cy="528" r="18" fill="#f5c542"/><circle cx="97" cy="528" r="23" fill="#f5c542" opacity=".18" filter="url(#blur8)"/>
+<text x="97" y="533" text-anchor="middle" font-size="14" font-weight="700" fill="#05070d">S</text>
+<text x="128" y="523" font-size="20" font-weight="500" class="t">Document summarisation</text>
+<text x="128" y="546" font-size="15" class="m">Johnson Controls · inspection reports</text>
+<text x="520" y="534" font-size="17" class="t">BART · BERT</text>
+<text x="720" y="534" font-size="17" class="t">2023</text>
+<rect x="800" y="513" width="96.80000000000001" height="30" rx="15" fill="rgba(255,255,255,.02)" stroke="rgba(255,255,255,.14)"/>
+<circle cx="815" cy="528" r="3.5" fill="#1fe0a0"/><text x="826" y="533" font-size="14.5" class="t">Shipped</text>
+<text x="1102" y="534" text-anchor="end" font-size="16" class="s">NLP</text><text x="1120" y="534" text-anchor="end" font-size="16" class="m">›</text>
+</g><g>
+<line x1="80" y1="566" x2="1120" y2="566" stroke="rgba(255,255,255,.08)"/>
+<circle cx="97" cy="604" r="18" fill="#8f7bff"/><circle cx="97" cy="604" r="23" fill="#8f7bff" opacity=".18" filter="url(#blur8)"/>
+<text x="97" y="609" text-anchor="middle" font-size="14" font-weight="700" fill="#05070d">C</text>
+<text x="128" y="599" font-size="20" font-weight="500" class="t">Customer insight NLP</text>
+<text x="128" y="622" font-size="15" class="m">Dell · root-cause of dissatisfaction</text>
+<text x="520" y="610" font-size="17" class="t">BERT · LDA</text>
+<text x="720" y="610" font-size="17" class="t">2021</text>
+<rect x="800" y="589" width="96.80000000000001" height="30" rx="15" fill="rgba(255,255,255,.02)" stroke="rgba(255,255,255,.14)"/>
+<circle cx="815" cy="604" r="3.5" fill="#1fe0a0"/><text x="826" y="609" font-size="14.5" class="t">Shipped</text>
+<text x="1102" y="610" text-anchor="end" font-size="16" class="s">NLP</text><text x="1120" y="610" text-anchor="end" font-size="16" class="m">›</text>
+</g></g>
+</svg>
