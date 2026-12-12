@@ -127,6 +127,7 @@ motto:      "Keep learning, keep building"
 
 | Project | What it does | Stack |
 |---|---|---|
+| **[archgen](https://github.com/SandyeepSharma/cloudinfra_from_architecture_design)** | Turns an **architecture diagram** (Mermaid, draw.io, YAML or an image) into a least-privilege **access plan** and reusable **Terraform** for AWS and Google Cloud | Claude vision · Terraform · AWS · GCP |
 | **[api-to-mcp](https://github.com/SandyeepSharma/api-to-mcp)** | LangGraph agent that turns any OpenAPI spec into a **self-verified MCP server**: it runs the code it writes, calls every tool and repairs failures in a fix loop | LangGraph · MCP · OpenAI |
 | **Supply-chain decarbonisation** | 4-stage GenAI pipeline: hotspot detection, lever generation, constraint validation, ranking | GPT-4o · RAG · FastAPI |
 | **Demand forecasting** | Ensemble forecasting across 15+ markets, accuracy **55% → 82%** | ARIMA · XGBoost · LSTM |
